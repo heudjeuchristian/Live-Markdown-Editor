@@ -1,0 +1,5 @@
+{
+  "name": "Live Markdown Editor",
+  "description": "A real-time Markdown editor that converts your input to formatted HTML and allows saving drafts to your browser's local storage.",
+  "requestFramePermissions": []
+}
